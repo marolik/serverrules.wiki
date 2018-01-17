@@ -1,3 +1,1 @@
-Гл.Администратор - Артем Артемов.
-OverWatch - Maik Markov
-OverWatch - John Johnov
+_Ответственный за написание правил: Maik Markov_
