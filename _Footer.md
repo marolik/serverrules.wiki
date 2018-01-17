@@ -1,1 +1,3 @@
-Do u know de wae?
+Гл.Администратор - Артем Артемов.
+OverWatch - Maik Markov
+OverWatch - John Johnov
